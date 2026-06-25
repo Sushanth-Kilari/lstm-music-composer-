@@ -1,0 +1,10 @@
+tensorflow>=2.13.0
+keras>=2.13.0
+music21>=8.0.0
+numpy>=1.24.0
+pandas>=1.5.0
+mido>=1.2.10
+pretty_midi>=0.2.10
+librosa>=0.10.0
+scipy>=1.10.0
+matplotlib>=3.7.0
